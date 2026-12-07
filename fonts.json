@@ -707,6 +707,12 @@
       "generic": ["fantasy","sans-serif"]
     },
     {
+      "name": "Times New Roman",
+      "file": "Times New Roman.TTF",
+      "tags": ["Text","Times","Times New Roman","Classical"],
+      "generic": ["serif"]
+    },
+    {
       "name": "Twentieth Century",
       "file": "TwCenMT-Regular.ttf",
       "tags": ["Helvetica","Avant Garde","Art Deco"],
