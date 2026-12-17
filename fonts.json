@@ -76,6 +76,12 @@
       "generic": ["serif"]
     },
     {
+      "name": "Astrud",
+      "file": "Astrud.ttf",
+      "tags": ["Art deco","display"],
+      "generic": ["san-serif"]
+    },
+    {
       "name": "Attentica 4F",
       "file": "Attentica 4F UltraLight.ttf",
       "tags": ["Display"],
@@ -221,6 +227,12 @@
       "file": "colleges.ttf",
       "tags": ["Display","Block","Slab","College"],
       "generic": ["serif"]
+    },
+    {
+      "name": "Copasetic",
+      "file": "CopaseticNF.ttf",
+      "tags": ["Deco","Art Deco","Display"],
+      "generic": ["san-serif"]
     },
     {
       "name": "Copperplate CC",
@@ -522,7 +534,7 @@
     {
       "name": "Montserrat",
       "file": "Montserrat-Regular.ttf",
-      "tags": ["Franklin","Futura","Gothic"],
+      "tags": ["Franklin","Futura","Gothic","Helvetica","Arial"],
       "generic": ["sans-serif"]
     },
     {
